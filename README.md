@@ -1,6 +1,3 @@
-# Tema do Meu Projeto
-
-Inovações na Agricultura
 # Inovações na Agricultura - Página Web Premium
 
 ## 🌾 Tema da Página
